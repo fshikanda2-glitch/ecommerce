@@ -1,0 +1,128 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #3498db;
+  color: white;
+  text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f7ff;
+}
+
+ul {
+  list-style-type: disc;
+  text-align: left;
+  margin: 0;
+  padding-left: 18px;
+  color: #34495e;
+}
+
+td {
+  color: #2c3e50;
+}
+
+/* Category badge styles */
+.electronics {
+  background: #1abc9c;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.computers {
+  background: #9b59b6;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.accessories {
+  background: #f39c12;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.fashion {
+  background: #e91e63;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.wearables {
+  background: #2ecc71;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.gaming {
+  background: #34495e;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.smart-home {
+  background: #e67e22;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.cosmetics {
+  background: #ff69b4;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.cameras {
+  background: #2980b9;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.home {
+  background: #8e44ad;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.books {
+  background: #27ae60;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
